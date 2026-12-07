@@ -1,6 +1,48 @@
 [
   {
     "source": "banque_mondiale",
+    "ext_id": "OP00485779",
+    "pays": "Eastern and Southern Africa",
+    "organisme": "Food Systems Resilience Program for Eastern and Southern Africa (Phase 3) FSRP",
+    "titre": "Supply and Delivery of Veterinary Drugs and Medical Supplies for Livestock Treatment Campaign in Puntland",
+    "description": "Supply and Delivery of Veterinary Drugs and Medical Supplies for Livestock Treatment Campaign in Puntland",
+    "type": "Contract Award",
+    "date_pub": "05-Dec-2026",
+    "date_limite": "",
+    "financement": "Banque Mondiale",
+    "lien": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00485779",
+    "texte_recherche": "food systems resilience program for eastern and southern africa (phase 3) fsrp supply and delivery of veterinary drugs and medical supplies for livestock treatment campaign in puntland",
+    "zone": "régional",
+    "id_hash": "eaf2d98b5d18bf4f",
+    "score": 40,
+    "mots_cles": [
+      "veterinary"
+    ],
+    "date_collecte": "2026-12-07T01:42:02"
+  },
+  {
+    "source": "banque_mondiale",
+    "ext_id": "OP00485778",
+    "pays": "Eastern and Southern Africa",
+    "organisme": "Food Systems Resilience Program for Eastern and Southern Africa (Phase 3) FSRP",
+    "titre": "Supply of Improved Poultry Pullets, Feed, Veterinary Inputs, for 13 CIGs and Two LPOs in Puntland",
+    "description": "Supply of Improved Poultry Pullets, Feed, Veterinary Inputs, for 13 CIGs and Two LPOs in Puntland",
+    "type": "Contract Award",
+    "date_pub": "05-Dec-2026",
+    "date_limite": "",
+    "financement": "Banque Mondiale",
+    "lien": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00485778",
+    "texte_recherche": "food systems resilience program for eastern and southern africa (phase 3) fsrp supply of improved poultry pullets, feed, veterinary inputs, for 13 cigs and two lpos in puntland",
+    "zone": "régional",
+    "id_hash": "1b4106a2b1f864c4",
+    "score": 40,
+    "mots_cles": [
+      "veterinary"
+    ],
+    "date_collecte": "2026-12-07T01:42:02"
+  },
+  {
+    "source": "banque_mondiale",
     "ext_id": "OP00481295",
     "pays": "Eastern and Southern Africa",
     "organisme": "Food Systems Resilience Program for Eastern and Southern Africa - Madagascar",
