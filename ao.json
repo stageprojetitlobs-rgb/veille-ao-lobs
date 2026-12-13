@@ -1,6 +1,29 @@
 [
   {
     "source": "banque_mondiale",
+    "ext_id": "OP00487035",
+    "pays": "Western and Central Africa",
+    "organisme": "Regional Sahel Pastoralism Support Project II",
+    "titre": "Acquisition des vaccins et diluants PPCB et PPR (2026-2027) en complément",
+    "description": "Acquisition des vaccins et diluants PPCB et PPR (2026-2027) en complément",
+    "type": "Contract Award",
+    "date_pub": "11-Dec-2026",
+    "date_limite": "",
+    "financement": "Banque Mondiale",
+    "lien": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00487035",
+    "texte_recherche": "regional sahel pastoralism support project ii acquisition des vaccins et diluants ppcb et ppr (2026-2027) en complément",
+    "zone": "régional",
+    "id_hash": "65882cab6b66d1dd",
+    "score": 60,
+    "mots_cles": [
+      "vaccin",
+      "ppcb",
+      "ppr"
+    ],
+    "date_collecte": "2026-12-13T08:22:29"
+  },
+  {
+    "source": "banque_mondiale",
     "ext_id": "OP00485779",
     "pays": "Eastern and Southern Africa",
     "organisme": "Food Systems Resilience Program for Eastern and Southern Africa (Phase 3) FSRP",
